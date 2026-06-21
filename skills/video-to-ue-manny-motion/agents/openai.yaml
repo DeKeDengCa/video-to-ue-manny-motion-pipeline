@@ -1,4 +1,4 @@
 interface:
-  display_name: "Video to UE Manny Motion"
-  short_description: "Convert video motion to UE Manny preview"
-  default_prompt: "Use $video-to-ue-manny-motion to convert a motion video into a UE-importable FBX and Manny preview scene."
+  display_name: "Video to UE Motion"
+  short_description: "Import and retarget video mocap to UE"
+  default_prompt: "Use $video-to-ue-manny-motion to convert video motion into UE assets, retarget to a target skeletal mesh, and verify a preview scene."
