@@ -34,3 +34,4 @@ work/tools/
 Thumbs.db
 *.tmp
 *.bak
+gh_auth_login.*.log
