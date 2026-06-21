@@ -1,0 +1,71 @@
+{
+  "started_at": "2026-06-21T12:24:35",
+  "input_video": null,
+  "capture_dir": "E:\\UE\\Project\\video-to-ue-manny-motion-pipeline\\outputs\\gvhmr_dance_capture",
+  "ue_preview_project": "E:\\UE\\Project\\video-to-ue-manny-motion-pipeline\\outputs\\ue_preview\\GVHMRPreview.uproject",
+  "steps": [
+    {
+      "label": "verify_gvhmr_deliverables",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "E:\\UE\\Project\\video-to-ue-manny-motion-pipeline\\work\\verify_gvhmr_deliverables.py",
+        "--dir",
+        "E:\\UE\\Project\\video-to-ue-manny-motion-pipeline\\outputs\\gvhmr_dance_capture"
+      ],
+      "returncode": 0,
+      "seconds": 0.442
+    },
+    {
+      "label": "verify_smpl_bvh",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "E:\\UE\\Project\\video-to-ue-manny-motion-pipeline\\work\\verify_smpl_bvh.py",
+        "--bvh",
+        "E:\\UE\\Project\\video-to-ue-manny-motion-pipeline\\outputs\\gvhmr_dance_capture\\smpl_dance_animation_only.bvh"
+      ],
+      "returncode": 0,
+      "seconds": 0.051
+    },
+    {
+      "label": "create_preview_fbx",
+      "command": [
+        "C:\\Program Files\\Blender Foundation\\Blender 4.2\\blender.exe",
+        "--background",
+        "--python",
+        "E:\\UE\\Project\\video-to-ue-manny-motion-pipeline\\work\\blender_create_smpl_preview_fbx.py",
+        "--",
+        "--bvh",
+        "E:\\UE\\Project\\video-to-ue-manny-motion-pipeline\\outputs\\gvhmr_dance_capture\\smpl_dance_animation_only.bvh",
+        "--output",
+        "E:\\UE\\Project\\video-to-ue-manny-motion-pipeline\\outputs\\ue_preview\\Assets\\smpl_dance_preview_mesh_anim.fbx"
+      ],
+      "returncode": 0,
+      "seconds": 4.144
+    },
+    {
+      "label": "verify_preview_fbx",
+      "command": [
+        "C:\\Program Files\\Blender Foundation\\Blender 4.2\\blender.exe",
+        "--background",
+        "--python",
+        "E:\\UE\\Project\\video-to-ue-manny-motion-pipeline\\work\\blender_verify_preview_fbx.py",
+        "--",
+        "--fbx",
+        "E:\\UE\\Project\\video-to-ue-manny-motion-pipeline\\outputs\\ue_preview\\Assets\\smpl_dance_preview_mesh_anim.fbx"
+      ],
+      "returncode": 0,
+      "seconds": 1.041
+    }
+  ],
+  "artifacts": {
+    "hmr4d_results": "E:\\UE\\Project\\video-to-ue-manny-motion-pipeline\\outputs\\gvhmr_dance_capture\\hmr4d_results.pt",
+    "smpl_npz": "E:\\UE\\Project\\video-to-ue-manny-motion-pipeline\\outputs\\gvhmr_dance_capture\\smpl_motion_params.npz",
+    "smpl_bvh": "E:\\UE\\Project\\video-to-ue-manny-motion-pipeline\\outputs\\gvhmr_dance_capture\\smpl_dance_animation_only.bvh",
+    "ue_importable_fbx": "E:\\UE\\Project\\video-to-ue-manny-motion-pipeline\\outputs\\ue_preview\\Assets\\smpl_dance_preview_mesh_anim.fbx"
+  },
+  "warnings": [
+    "Reused existing smpl_motion_params.npz because it is newer than hmr4d_results.pt.",
+    "Reused existing SMPL BVH by request."
+  ],
+  "finished_at": "2026-06-21T12:24:41"
+}

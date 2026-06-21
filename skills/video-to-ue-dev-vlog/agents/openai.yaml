@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video to UE Dev Vlog"
+  short_description: "Record motion pipeline issues and vlog notes"
+  default_prompt: "Use $video-to-ue-dev-vlog to record a technical vlog and issue log for the video-to-UE motion pipeline."

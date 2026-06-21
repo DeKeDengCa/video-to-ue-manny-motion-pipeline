@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Unreal generated data
+outputs/ue_preview/Intermediate/
+outputs/ue_preview/Saved/Autosaves/
+outputs/ue_preview/Saved/Backup/
+outputs/ue_preview/Saved/Collections/
+outputs/ue_preview/Saved/Config/
+outputs/ue_preview/Saved/Crashes/
+outputs/ue_preview/Saved/DerivedDataCache/
+outputs/ue_preview/Saved/Logs/
+outputs/ue_preview/Saved/SourceControl/
+outputs/ue_preview/.vs/
+outputs/ue_preview/Binaries/
+outputs/ue_preview/DerivedDataCache/
+outputs/ue_preview/Intermediate/
+
+# Local heavyweight dependency caches
+work/envs/
+work/pkgs/
+work/pip_cache/
+work/hf_cache/
+work/pydeps/
+work/repos/
+work/tools/
+
+# Local editor/system files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

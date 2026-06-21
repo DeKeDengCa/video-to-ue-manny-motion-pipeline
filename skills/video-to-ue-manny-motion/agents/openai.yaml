@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video to UE Manny Motion"
+  short_description: "Convert video motion to UE Manny preview"
+  default_prompt: "Use $video-to-ue-manny-motion to convert a motion video into a UE-importable FBX and Manny preview scene."
